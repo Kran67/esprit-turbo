@@ -1,0 +1,120 @@
+﻿ESPRIT TURBO - NOTES DE VERSION
+© 2026 MigDev
+
+
+============================================================
+Version v1.1
+============================================================
+
+Nouveautés :
+
+Atelier des circuits
+- Construction de circuits : tracé, lignes droites, relief, décor, tunnels,
+  zones de travaux et ligne de départ.
+- Bouton « Corriger le circuit » quand le tracé a des erreurs.
+- Tracé au hasard et réglage du relief (de 0,4 à 3).
+- Circuits à exporter et à importer (fichiers .circuit.json).
+- Colonne « Personnalisé » au choix du circuit.
+
+Course
+- Trafic (aucun, léger, dense) : citadines, berlines, pick-up, camionnettes,
+  camions et citernes. Mode course seulement.
+- Klaxon des conducteurs du trafic quand une voiture les frôle.
+- Difficulté : facile, moyen, difficile, extrême.
+- Force centrifuge réaliste : il faut ralentir avant les virages.
+- Dérapage dans les virages serrés, jusqu'à 45° dans les épingles.
+- La pente compte : vitesse perdue en montée, gagnée en descente.
+- Adversaires soumis aux mêmes règles que le joueur : dérapage, force
+  centrifuge, eau, carburant, ravitaillement, réparation, traces de pneus.
+
+Sons et menus
+- Deux nouvelles musiques : choix de la voiture et du circuit, et course.
+- Pause : choix de la musique, boutons « Appliquer » et « Annuler ».
+- Lecture, curseur de temps et « ma conduite » retirés : la course reprend
+  toujours là où elle s'est arrêtée.
+- Notes de version : clic sur le numéro de version, sur l'écran titre.
+- Bouton « Retour au titre » au choix de la voiture et du circuit.
+
+Technique
+- Téléchargement plus léger et moins de calculs par image.
+- Version prête à mettre en ligne, code protégé contre la lecture facile.
+
+Corrections :
+
+Conduite et adversaires
+- Direction gauche / droite plus douce.
+- Marche arrière de nouveau possible à l'arrêt.
+- Les adversaires font le plein à temps, sans panne sèche sur la route.
+- Une voiture en panne sèche est classée « abandon ».
+
+Image
+- Plus de neige dans le canyon ni dans le désert.
+- Relief des circuits personnalisés bien pris en compte.
+- Vue du dessus : tunnels et arches ne cachent plus la route.
+- Arbres, rochers et cactus posés sur le sol ; montagnes voilées par la pluie.
+- Phares des adversaires allumés dans les tunnels.
+- Volets des phares de l'Elan arrachés avec le capot.
+- Titre : appels de phares calés sur les feux de chaque voiture.
+
+Menus, scores et sons
+- Panneau de réglages affiché devant le plan du circuit et utilisable au
+  clavier.
+- Réglages gardés après la démo.
+- Scores conservés quand le jeu est ouvert dans deux onglets, et temps
+  affichés pareil partout.
+- Emira GT4 et Emira V6 distinguées dans les scores.
+- Plus de musiques superposées.
+- Fichier de voiture mal chargé : nouvel essai automatique.
+- Circuit importé invalide refusé sans bloquer le jeu.
+
+Téléphone
+- Choix de la voiture, circuits et atelier utilisables téléphone couché.
+- Pédale et volant suivent chacun leur doigt.
+- Bouton « Pause » absent hors de la course, où il cachait le titre.
+
+
+============================================================
+Version v1.0
+============================================================
+
+Nouveautés :
+
+Course
+- Course en 3D avec caméra qui suit la voiture, à la manière des jeux des
+  années 90.
+- 5 circuits : campagne, canyon, bord de mer, ville, désert, avec tunnels et
+  zones de travaux.
+- 8 voitures : Esprit, Elan, Elise, Exige, Evora, Evija, Emira V6, Emira GT4.
+- 4 modes : course, arcade (bonus et malus), contre la montre, fantôme.
+- Adversaires, tours, position et classement final.
+- Carburant, ravitaillement et réparation après la ligne de départ.
+- Demi-tour et alerte « mauvais sens ».
+- Dégâts visibles et progressifs, pièces arrachées, fumée, explosion.
+
+Image
+- 4 vues : poursuite, ras de route, habitacle, dessus.
+- Heure de la journée réglable, phares, brouillard.
+- Pluie et neige au hasard, flaques, projections, essuie-glaces.
+- Bitume et décors en relief, reflets, ombres douces, rayons du soleil,
+  particules, flou de mouvement, traces de pneus.
+- Tableau de bord : vitesse, compte-tours, rapport, plan du circuit,
+  carburant, dégâts.
+
+Sons et menus
+- Moteur, turbo, pneus, vent, pluie, chocs et écho des tunnels.
+- Musique de titre, écran titre animé, barre de chargement.
+- Choix de la voiture et du circuit, meilleurs scores et records.
+- Démo automatique après une minute sans rien toucher.
+- Réglages des effets pour les ordinateurs lents.
+- Commandes au clavier et au toucher.
+
+Corrections :
+
+- Rien n'est plus dessiné derrière la caméra.
+- Son du moteur plus grave, flaques moins nombreuses.
+- Les adversaires reviennent en piste après une sortie.
+- Aiguilles des compteurs recalées.
+- Bonus « boost » du mode arcade réparé.
+- Pare-chocs de l'Elise remis en place.
+- Couleurs des voitures identiques partout.
+- Vignette du désert sans voiture.

@@ -1,0 +1,13 @@
+﻿ESPRIT TURBO - CRÉDITS
+
+Jeu : © 2026 MigDev.
+
+Modèle « Lotus Emira » : Car2022 (Sketchfab), licence CC-BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/), modèle converti et allégé.
+Montagnes : « Rocky Terrain 03 », Amal Kumar, polyhaven.com, licence CC0.
+Ciel : « Kloofendal 48d Partly Cloudy (Pure Sky) », Greg Zaal et Jarod Guest,
+  polyhaven.com, licence CC0.
+Affichage 3D : three.js, licence MIT (https://threejs.org).
+
+Lotus et les noms des modèles sont des marques de leur propriétaire. Ce jeu
+n'est ni produit ni approuvé par Lotus.
